@@ -1,6 +1,6 @@
 # Peka
 
-A role-based platform with three modules: **HR**, **College** and **Freshers**. React client, Express API, MongoDB Atlas.
+A role-based platform with three modules: **HR**, **College** and **Freshers**. React client, Express API, MongoDB-Atlas.
 
 ## Status
 
